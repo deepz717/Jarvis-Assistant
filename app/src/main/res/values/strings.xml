@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Jarvis</string>
+    <string name="status_text">Status: Ready</string>
+    <string name="btn_start">Start Listening</string>
+    <string name="btn_stop">Stop Listening</string>
+
+    <!-- Error messages -->
+    <string name="error_mic_permission">Microphone permission is required</string>
+    <string name="error_model_load">Failed to load model</string>
+    <string name="status_listening">Listening…</string>
+    <string name="status_stopped">Stopped</string>
+    <string name="status_loading">Loading Vosk model…</string>
+</resources>
